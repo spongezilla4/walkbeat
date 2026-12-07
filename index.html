@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WalkBeat</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --muted: #555555;
+      --link: #0b57d0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #16181c;
+        --text: #eceff4;
+        --muted: #a0a7b4;
+        --link: #8ab4f8;
+      }
+    }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      max-width: 36rem;
+      margin: 3rem auto;
+      padding: 0 1.25rem;
+    }
+    h1 { margin-bottom: 0.25rem; }
+    .tagline { color: var(--muted); margin-top: 0; }
+    a { color: var(--link); }
+    footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <h1>WalkBeat</h1>
+  <p class="tagline">Walk to the beat and arrive on time.</p>
+
+  <p>
+    WalkBeat is a side project in development. You enter where you are going and
+    when you need to be there, and it works out the walking pace you need, then
+    suggests songs whose tempo matches your steps.
+  </p>
+
+  <p>Work in progress. A working version is coming soon.</p>
+
+  <footer>
+    Tempo data provided by
+    <a href="https://getsongbpm.com" rel="noopener">GetSongBPM.com</a>.
+  </footer>
+</body>
+</html>
